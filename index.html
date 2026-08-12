@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kerala Lottery Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>🎟️ Kerala Lottery Booking</h1>
+
+<div class="prices">
+<button class="active" data-price="40">₹40</button>
+<button data-price="50">₹50</button>
+<button data-price="100">₹100</button>
+</div>
+
+<div class="custom-box">
+<input id="custom" maxlength="6" placeholder="Enter 6-digit number">
+<button id="add">Add Number</button>
+</div>
+
+<div id="tickets"></div>
+
+<div class="summary">
+<p>Tickets: <span id="count">0</span></p>
+<p>Price: ₹<span id="price">40</span></p>
+<p>Total: ₹<span id="total">0</span></p>
+</div>
+
+<input id="utr" placeholder="UTR / Ref Number">
+
+<div class="actions">
+<button id="copy">Copy UPI ID</button>
+<button id="send">Send WhatsApp Order</button>
+</div>
+
+<p>⏳ Time Left: <span id="timer"></span></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
